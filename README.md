@@ -25,7 +25,7 @@ Add the following to your `CMakeLists.txt`:
 ```cmake
 include(FetchContent)
 
-FetchContent_Declare(GMFN GIT_REPOSITORY https://github.com/NsPro04/GetModuleFileName.git GIT_TAG "v1.0.2")
+FetchContent_Declare(GMFN GIT_REPOSITORY https://github.com/NsPro04/GetModuleFileName.git GIT_TAG "v1.0.3")
 FetchContent_MakeAvailable(GMFN)
 ```
 
