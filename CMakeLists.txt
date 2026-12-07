@@ -33,7 +33,7 @@ endif ()
 get_cmake_property(CMAKE_GENERATOR_IS_MULTI_CONFIG GENERATOR_IS_MULTI_CONFIG)
 
 if (NOT CMAKE_GENERATOR_IS_MULTI_CONFIG)
-    if (NOT CMAKE_BUILD_TYPE)
+    if (NOT DEFINED CMAKE_BUILD_TYPE)
         set(CMAKE_BUILD_TYPE "Release" CACHE STRING "Build type" FORCE)
         message(STATUS "CMAKE_BUILD_TYPE is not specified. Using default: ${CMAKE_BUILD_TYPE}")
     endif ()
